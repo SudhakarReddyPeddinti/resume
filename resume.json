@@ -6,7 +6,7 @@
 		"email": "p.reddy.sudhakar@gmail.com",
 		"phone": "816-859-4443",
 		"url": "https://linkedin.com/in/sudhakar-reddy-peddinti",
-		"summary": "Staff Software Engineer with 10+ years of experience designing and scaling high-performance Java/Spring Boot microservices and real-time/batch data pipelines at a Fortune 1 global retailer. Expert in distributed backend architectures, stream processing (Spark Streaming, Kafka), workload automation (Control-M), and enterprise data warehousing (Azure Synapse Analytics). Specialist in polyglot data layers (PostgreSQL, Cassandra, CosmosDB, Elasticsearch), high-concurrency caching strategies, and zero-downtime database migrations. Proven track record of translating complex product requirements into resilient, highly available systems that drive business impact.",
+		"summary": "Staff Software Engineer with 10+ years of experience architecting high-throughput Java/Spring Boot microservices, search signal and data pipelines, and ML-integrated search platforms at Walmart. Deep domain expertise across query-intent and affinity overrides, faceted retrieval, A/B experimentation, LLM-powered search diagnostics, and end-to-end item/ranking debugging. Proven technical leader driving platform modernization, runtime search integrations (Polaris/Preso/FNS), and zero-downtime migrations across PostgreSQL, Cassandra, CosmosDB, and Elasticsearch.",
 		"location": {
 			"address": "",
 			"postalCode": "95126",
@@ -32,46 +32,20 @@
 			"name": "Walmart",
 			"position": "Staff Software Engineer",
 			"location": "Sunnyvale, CA",
-			"startDate": "2023-10",
-			"endDate": "Present",
-			"summary": "Lead architectural strategy for core backend microservices and high-throughput data synchronization pipelines powering search ranking, faceted navigation, and merchandising rules for 8 Global Markets, directly optimizing search relevance to drive conversion velocity and global business revenue.",
-			"highlights": [
-				"Engineered an automated Facet Lifecycle Management backend utilizing a custom State Machine; managed 82,000+ business curations backed by CosmosDB and Elasticsearch with self-healing distributed reconciliation.",
-				"Designed a high-scale analytics pipeline integrating Azure Synapse Analytics and Control-M to ingest and analyze 500M+ monthly user interaction logs, translating telemetry into real-time merchandising adjustments.",
-				"Designed a resilient Spark Streaming and Kafka pipeline for near-real-time synchronization, implementing idempotent processing and Cassandra TTL contracts to eliminate race conditions across 100M+ catalog items.",
-				"Spearheaded performance tuning, JVM optimization (G1GC, connection pool sizing), and tech modernization of core Java microservices; standardized Kubernetes resource scaling to improve system throughput by 20%.",
-				"Architected a zero-downtime data layer migration for the Item-Pinning microservice, designing tenant-aware DAOs with dual-write synchronization across AzureSQL and GCP PostgreSQL to onboard 5 global markets with zero service interruption."
-			]
-		},
-		{
-			"name": "Walmart",
-			"position": "Senior Software Engineer",
-			"location": "Sunnyvale, CA",
-			"startDate": "2020-01",
-			"endDate": "2023-10",
-			"summary": "Owned technical design, data-model migrations, and real-time streaming architectures for core rules-management and experiment-evaluation backend microservices.",
-			"highlights": [
-				"Built the Affinity Override Spring Boot microservice from scratch, implementing custom caching policies and asynchronous Azure Blob Storage exports to ingest and process bulk data at 10k events/sec.",
-				"Architected event-driven A/B testing and interleaving experiment infrastructure, utilizing Kafka to broadcast rule updates and implementing safety gates to prevent rule collision in production.",
-				"Deconstructed a legacy monolithic application into independent Java microservices, extracting the Category Intervention service to isolate CPU resources and double deployment velocity.",
-				"Designed and deployed a Spark Streaming data pipeline to synchronize product catalog updates with Elasticsearch and Cassandra, reducing cache synchronization lag from 4 hours to under 30 seconds.",
-				"Engineered a versioned NoSQL data model for the core Rules Engine, replacing relational tables with CosmosDB schemas and executing a zero-downtime, 4-phase migration of 58,000+ business rules.",
-				"Led zero-downtime migrations from AzureSQL to GCP Cloud SQL (PostgreSQL), establishing distributed cache clusters and optimizing index strategies to support 15,000+ QPS."
-			]
-		},
-		{
-			"name": "Walmart",
-			"position": "Software Engineer III",
-			"location": "Sunnyvale, CA",
 			"startDate": "2018-01",
-			"endDate": "2020-01",
-			"summary": "Developed core Java backend microservices and scheduled data-synchronization jobs for search-curation and item-ranking systems.",
+			"endDate": "Present",
+			"summary": "Promoted from SWE III through Senior SWE to Staff Software Engineer; lead architectural strategy and cross-team technical contracts for Search Tools, owning backend microservices, signal enrichment pipelines, AI-powered search diagnostics, and runtime integrations (Polaris, Preso, FNS).",
 			"highlights": [
-				"Developed core components of the Item-Pinning microservice, resolving database connection pool bottlenecks in Couchbase and improving P99 read latencies by 25%.",
-				"Engineered the Manual Shelves Syncer microservice, building high-throughput REST APIs and delta-synchronization logic to process incremental data changes in real-time.",
-				"Orchestrated complex batch data pipelines and background synchronization jobs using Control-M and Concord, ensuring reliable data delivery under strict SLA thresholds.",
-				"Designed high-performance REST APIs and scalable data models for search curation tools, implementing distributed transaction tracing to improve request observability.",
-				"Designed extensible database schemas and modular boundaries to decouple legacy monoliths into dedicated microservices, accelerating feature delivery times."
+				"Built LLM-powered search diagnostic workflows and a self-service ranking-explainability API in Sherlock-AI (Python/Agno)—analyzing search ranking logic across Polaris/Preso/FNS with deterministic cohort/pairwise evidence, citation integrity, cache fallback, and manual-override evaluation, alongside Sunlight UI improvements.",
+				"Led the Elasticsearch-to-OpenSearch migration across US and international tenants—implementing search-after keyset pagination, query chunking, and alias/wildcard hardening—and drove cross-org Facets ownership transfer (82,000+ curations), Grafana alerting, and SSP compliance.",
+				"Architected B2B and B2C Facets schemas, reactive Cassandra/MegaCache dual-write paths, tenant-gated CosmosDB/OpenSearch primers with Concord scheduling, and the Discovery Service v2 / SFCS data-layer overhaul (per-rule branching, Cassandra TTL SLAs) with Runtime and Algo teams.",
+				"Engineered Discovery Service v2 and Spring WebFlux APIs for bulk modify/delete, unpublish/expiration state machines with blacklist preservation, and guarded CosmosDB revision purges (>16GB partition threshold) with dry-run/emergency-stop controls and 16500 throttling fixes.",
+				"Architected Presto V2 and Guru Perceive Editor backends across 58,000+ active override rules, built signal-insight-svc for search signal caching and enrichment, and engineered item-debugger plus worker/ingestion pipelines (tools-workers-svc, search-sbms-datapipeline-app).",
+				"Raised engineering quality across 20+ repositories by reviewing 140+ Q2 and 90+ Q3 PRs, guiding Sam's team onboarding across 3 search tools, adding R2C contract-test KITT gates and Looper CI regression suites, and resolving Sonar/Snyk/Apiiro security blockers.",
+				"Architected interleaving experiment infrastructure for Perceive and Guide, enabling controlled A/B evaluation of Odyssey search override rules alongside rule-explosion controls and zero-item query expiration alerts.",
+				"Designed the V2 Normalization Service for Item-Pinning, migrating normalization pipelines from Couchbase to MeghaCache and Cassandra to enable multi-step A/B validation before production cutover.",
+				"Deconstructed the Guru monolith to extract CSID, built the Affinity Override Service (prod/non-prod Blob isolation, CCM config), and developed Hulu rule/item performance analytics services.",
+				"Executed zero-downtime Guru migrations from AzureSQL to GCP PostgreSQL, engineered the Manual Shelves Syncer delta-sync microservice, standardized Concord CI/CD pipelines across 6+ search services, and led 48-hour Log4Shell remediation."
 			]
 		},
 		{
@@ -81,9 +55,31 @@
 			"startDate": "2017-06",
 			"endDate": "2017-12",
 			"highlights": [
-				"Engineered high-performance data ingestion mechanisms for the BigSQL development team using Apache Spark and Hive.",
-				"Integrated machine learning pipelines on the DSX platform, optimizing R and Spark backends to run distributed data analytics.",
-				"Upgraded Watson Conversation bot interfaces, streamlining asynchronous state rendering to improve user interaction latency."
+				"Engineered high-throughput data ingestion pipelines for the BigSQL development team using Apache Spark and Hive.",
+				"Integrated machine learning pipelines on the IBM Data Science Experience (DSX) platform, optimizing R and Spark backends for distributed analytics.",
+				"Upgraded Watson Conversation bot interfaces, streamlining asynchronous state rendering to reduce user interaction latency."
+			]
+		},
+		{
+			"name": "University of Missouri - Kansas City",
+			"position": "Graduate Teaching Assistant",
+			"location": "Kansas City, MO",
+			"startDate": "2017-01",
+			"endDate": "2017-05",
+			"highlights": [
+				"Delivered tutorial lectures and designed hands-on lab assignments around machine learning concepts in Apache Spark for CS5542 (BigData Analytics and Applications).",
+				"Mentored graduate students on semester projects and analytics workflows using TensorFlow, Python, Flask, Heroku, and data visualization tools."
+			]
+		},
+		{
+			"name": "University of Missouri - Kansas City",
+			"position": "Graduate Research Assistant",
+			"location": "Kansas City, MO",
+			"startDate": "2016-07",
+			"endDate": "2017-01",
+			"highlights": [
+				"Extended a machine learning model within a predictive CRM platform to derive optimal work-guide recommendations aimed at boosting automotive sales.",
+				"Analyzed historical automotive operational data and composed reusable React.js single-page application components to visualize insights inside the predictive CRM tool."
 			]
 		},
 		{
@@ -93,21 +89,8 @@
 			"startDate": "2013-01",
 			"endDate": "2015-08",
 			"highlights": [
-				"Optimized relational database queries and index strategies for enterprise Java applications, reducing query execution latency by 40%.",
-				"Developed backend REST APIs and business logic using Java, Hibernate, and Spring MVC, ensuring strict adherence to performance and security standards.",
-				"Built and managed automated CI/CD pipelines using Jenkins and Maven, accelerating build and deployment cycles for production releases."
-			]
-		},
-		{
-			"name": "University of Missouri - Kansas City",
-			"position": "Graduate Research Assistant",
-			"location": "Kansas City, MO",
-			"startDate": "2016-07",
-			"endDate": "2017-05",
-			"highlights": [
-				"Engineered serverless backend APIs using Node.js, AWS Lambda, API Gateway, and S3 to ingest and store large datasets.",
-				"Developed a React.js and Redux-based web dashboard to visualize complex data analytics patterns in real-time.",
-				"Partnered with Cox Automotive to analyze operational workflows within autocare service departments, performing statistical modeling on time-intensive processes to identify bottlenecks and deliver data-driven efficiency insights."
+				"Proposed and implemented database query-pruning techniques for enterprise Java, Hibernate, and Spring MVC applications, reducing query execution latency to under 35 seconds.",
+				"Built CI/CD automation pipelines using Jenkins, Maven, and SVN, and earned the Best Performance award for root cause analysis on critical production issues."
 			]
 		}
 	],
@@ -129,122 +112,80 @@
 			"gpa": "3.15"
 		}
 	],
-	"projects": [
-		{
-			"name": "RecallExplain AI",
-			"description": "An AI-powered search recall diagnostics and explainability tool built using LangGraph.",
-			"highlights": [
-				"Architected a multi-agent LangGraph workflow to trace, analyze, and explain item retrieval paths within recommendation engines.",
-				"Designed semantic search tracing and query-intent explanation tools, reducing query-to-item recommendation debugging times for backend engineers."
-			]
-		},
-		{
-			"name": "Docker Failover & Load Balancing Engine",
-			"description": "A dynamic container orchestration system to automate resource scaling and failover recovery.",
-			"highlights": [
-				"Architected a Java-based container monitoring daemon that detects CPU/memory exhaustion and dynamically reallocates Docker containers.",
-				"Implemented threshold-based load-balancing algorithms to achieve zero-downtime container migration during node failure simulations."
-			]
-		},
-		{
-			"name": "Hybrid Curation & Recommendation System",
-			"description": "A personalized food curation and recommendation platform based on nutritional profiles and preferences.",
-			"highlights": [
-				"Engineered a recommendation engine that processes user nutritional data to output real-time personalized meal configurations.",
-				"Designed and deployed a mobile client with local data syncing, allowing offline rule evaluation and low-latency rendering."
-			]
-		}
-	],
 	"skills": [
 		{
-			"name": "Distributed Systems & Java Microservices",
+			"name": "Search, Relevance & ML Systems",
+			"keywords": [
+				"Rank Explainability & Search Diagnostics",
+				"Query-Intent & Affinity Overrides",
+				"Faceted Navigation & Retrieval",
+				"Interleaving & A/B Experimentation",
+				"LLM Agent Workflows (Agno, Sherlock-AI)",
+				"Apache Spark ML / TensorFlow"
+			]
+		},
+		{
+			"name": "Backend & Distributed Systems",
 			"keywords": [
 				"Java 8 / 11 / 17 / 21",
 				"Spring Boot 2.x / 3.x (MVC, WebFlux, Data JPA)",
-				"REST API Design (Contract-First)",
-				"Microservice Design Patterns",
-				"Concurrency & Multi-threading"
+				"Python (Flask)",
+				"REST API & Contract Design",
+				"Concurrency & Microservices",
+				"React.js / Node.js"
 			]
 		},
 		{
-			"name": "Datastores, Caching & Analytics",
+			"name": "Data Pipelines & Datastores",
 			"keywords": [
-				"PostgreSQL (GCP Cloud SQL, AzureSQL)",
-				"Apache Cassandra (TTL, distributed cache)",
+				"Apache Spark & Hive",
+				"Apache Kafka",
+				"PostgreSQL (GCP Cloud SQL)",
+				"Cassandra & MeghaCache",
 				"Azure CosmosDB (MongoDB API)",
-				"Elasticsearch (indexing, query optimization)",
-				"Couchbase / MeghaCache (connection pooling)",
-				"Azure Synapse Analytics",
+				"OpenSearch / Elasticsearch & Couchbase",
 				"Azure Blob Storage"
 			]
 		},
 		{
-			"name": "Data Pipelines & Streaming",
+			"name": "Cloud, DevOps & Infrastructure",
 			"keywords": [
-				"Apache Spark (Spark Streaming)",
-				"Apache Kafka (event-driven messaging)",
-				"Control-M Workload Automation",
-				"Concord / Scheduled CronJobs",
-				"ETL / ELT Pipeline Design",
-				"Data Validation & Consistency"
-			]
-		},
-		{
-			"name": "Infrastructure & DevOps",
-			"keywords": [
-				"Kubernetes (K8s, Pod Autoscaling, Probes)",
-				"CI/CD (Jenkins, GitHub Actions, Maven)",
+				"Kubernetes (WCNP)",
+				"Concord Pipeline Orchestration",
 				"GitOps Deployment (Kitt)",
-				"Akeyless / Vault (Secrets Management)",
-				"Service Mesh / Istio"
+				"CCM / CCM2",
+				"Vault / Akeyless",
+				"Service Mesh / Istio",
+				"CI/CD (Jenkins, GitHub Actions, Maven)"
 			]
 		},
 		{
-			"name": "Observability & Testing",
+			"name": "Observability & Quality",
 			"keywords": [
-				"Grafana / Prometheus Metrics",
-				"Open Observe / ELK Stack",
-				"JUnit / TestNG / Mockito",
-				"Regression Automation"
+				"OpenObserve",
+				"Grafana / Prometheus",
+				"PagerDuty Alerting",
+				"R2C Contract Testing / Looper CI",
+				"JUnit / Mockito / Regression Automation",
+				"SSP, Sonar & Snyk / Apiiro Remediation"
 			]
 		}
 	],
 	"publications": [],
-	"awards": [
-		{
-			"title": "Second Place",
-			"date": "2020",
-			"awarder": "Metropolitan Transportation Authority (MTA) – New York",
-			"summary": "Won second place in the 'Back on Track 2020' hackathon for designing public transit recovery solutions."
-		},
-		{
-			"title": "DXC Innovation Award",
-			"date": "2014",
-			"awarder": "DXC Technology / American Airlines",
-			"summary": "Recognized for conceptualizing and implementing a mobile-camera-based passport scanner for American Airlines, replacing expensive legacy hardware units."
-		}
-	],
-	"certificates": [
-		{
-			"name": "Google TensorFlow Certified Developer",
-			"date": "2020",
-			"issuer": "Google"
-		}
-	],
 	"key_differentiators": {
-		"summary": "Why hire me as a Staff Backend & Data Systems Engineer",
+		"summary": "Why hire me as a Staff Software Engineer – Search Systems & ML Infrastructure",
 		"points": [
 			{
-				"header": "High-Scale Microservices",
-				"detail": "I design and scale highly available Java/Spring Boot microservices powering global-scale e-commerce functionality. By building resilient APIs, implementing caching abstractions, and enforcing contract-driven development, I ensure robust, low-latency, and decoupled backend architectures."
+				"header": "Search Relevance & Override Architecture",
+				"detail": "I architect and scale the backend microservices, query/facet override platforms, and signal pipelines powering Walmart search—bridging product, runtime (Polaris/Preso/FNS), and ranking/algo teams across international markets."
 			},
 			{
-				"header": "End-to-End Pipelines & Analytics",
-				"detail": "I architect robust data synchronization and processing pipelines using Spark Streaming, Control-M, and Kafka. By integrating Azure Synapse Analytics, I bridge operational transactions with analytics environments, translating massive telemetry datasets into actionable business outcomes."
+				"header": "Safe Platform Modernization",
+				"detail": "I lead zero-downtime data layer and architecture migrations (Couchbase to Cassandra/MeghaCache, AzureSQL to GCP PostgreSQL, monolith decomposition) using dual-write DAOs, feature flags, and A/B validation."
 			},
 			{
-				"header": "Low-Risk Data Migrations",
-				"detail": "I specialize in zero-downtime migrations of high-volume relational and NoSQL datastores (AzureSQL, PostgreSQL, CosmosDB, Cassandra). Using dual-write patterns, feature flags, and automated validation gates, I migrate live production traffic with absolute safety."
+				"header": "Experimentation & AI-Driven Diagnostics",
+				"detail": "From interleaving A/B test infrastructure to LLM-powered search recall debugging (Sherlock-AI), item pipeline tracing (item-debugger), and signal enrichment (signal-insight-svc), I ship observable systems that accelerate relevance iteration."
 			}
 		]
 	}

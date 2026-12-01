@@ -5,9 +5,9 @@ _Staff Software Engineer_
 
 ---
 
-I am a Staff Software Engineer with 10+ years of experience, currently at Walmart. I specialize in designing and scaling high-performance Java/Spring Boot microservices, real-time/batch data processing pipelines (Spark Streaming, Control-M), and enterprise data warehousing integrations (Azure Synapse Analytics).
+I am a Staff Software Engineer with 10+ years of experience at Walmart, specializing in designing and scaling high-performance Java/Spring Boot microservices, search signal and data synchronization pipelines, and multi-tenant global serving infrastructure.
 
-At Walmart, I lead architectural strategy for backend services and data synchronization pipelines powering search curation and merchandising for Walmart's global e-commerce. My focus is on backend reliability, high-concurrency caching, zero-downtime database migrations, and clean API design.
+At Walmart, I lead architectural strategy for the Search Tools & Relevance platform—powering query-intent and affinity overrides, faceted retrieval, signal enrichment pipelines, interleaving A/B experimentation, and LLM-driven search diagnostics. My focus is on search relevance infrastructure, low-latency caching, zero-downtime database migrations, and clean API contracts.
 
 ---
 
