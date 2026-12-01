@@ -6,7 +6,7 @@
 		"email": "p.reddy.sudhakar@gmail.com",
 		"phone": "816-859-4443",
 		"url": "https://linkedin.com/in/sudhakar-reddy-peddinti",
-		"summary": "Staff Software Engineer with 10+ years of experience architecting high-throughput Java/Spring Boot microservices, search signal and data pipelines, and ML-integrated search platforms at Walmart. Deep domain expertise across query-intent and affinity overrides, faceted retrieval, A/B experimentation, LLM-powered search diagnostics, and end-to-end item/ranking debugging. Proven technical leader driving platform modernization, runtime search integrations (Polaris/Preso/FNS), and zero-downtime migrations across PostgreSQL, Cassandra, CosmosDB, and Elasticsearch.",
+		"summary": "Staff Software Engineer with 10+ years of experience architecting high-throughput Java/Spring Boot microservices and distributed data pipelines at Walmart. Deep domain expertise across query-intent understanding, faceted and item retrieval, A/B experimentation, and LLM-powered search diagnostics and explainability. Proven technical leader with a track record of modernizing platforms, integrating enterprise search ecosystems (Polaris, Preso, Perceive, SFCS), and executing zero-downtime migrations across PostgreSQL, Cassandra, CosmosDB, and OpenSearch/Elasticsearch.",
 		"location": {
 			"address": "",
 			"postalCode": "95126",
@@ -34,18 +34,16 @@
 			"location": "Sunnyvale, CA",
 			"startDate": "2018-01",
 			"endDate": "Present",
-			"summary": "Promoted from SWE III through Senior SWE to Staff Software Engineer; lead architectural strategy and cross-team technical contracts for Search Tools, owning backend microservices, signal enrichment pipelines, AI-powered search diagnostics, and runtime integrations (Polaris, Preso, FNS).",
+			"summary": "Lead architectural strategy and cross-team technical direction for Search Tools—owning core backend microservices, search override platforms, signal enrichment pipelines, and AI-powered search diagnostics.",
 			"highlights": [
-				"Built LLM-powered search diagnostic workflows and a self-service ranking-explainability API in Sherlock-AI (Python/Agno)—analyzing search ranking logic across Polaris/Preso/FNS with deterministic cohort/pairwise evidence, citation integrity, cache fallback, and manual-override evaluation, alongside Sunlight UI improvements.",
-				"Led the Elasticsearch-to-OpenSearch migration across US and international tenants—implementing search-after keyset pagination, query chunking, and alias/wildcard hardening—and drove cross-org Facets ownership transfer (82,000+ curations), Grafana alerting, and SSP compliance.",
-				"Architected B2B and B2C Facets schemas, reactive Cassandra/MegaCache dual-write paths, tenant-gated CosmosDB/OpenSearch primers with Concord scheduling, and the Discovery Service v2 / SFCS data-layer overhaul (per-rule branching, Cassandra TTL SLAs) with Runtime and Algo teams.",
-				"Engineered Discovery Service v2 and Spring WebFlux APIs for bulk modify/delete, unpublish/expiration state machines with blacklist preservation, and guarded CosmosDB revision purges (>16GB partition threshold) with dry-run/emergency-stop controls and 16500 throttling fixes.",
-				"Architected Presto V2 and Guru Perceive Editor backends across 58,000+ active override rules, built signal-insight-svc for search signal caching and enrichment, and engineered item-debugger plus worker/ingestion pipelines (tools-workers-svc, search-sbms-datapipeline-app).",
-				"Raised engineering quality across 20+ repositories by reviewing 140+ Q2 and 90+ Q3 PRs, guiding Sam's team onboarding across 3 search tools, adding R2C contract-test KITT gates and Looper CI regression suites, and resolving Sonar/Snyk/Apiiro security blockers.",
-				"Architected interleaving experiment infrastructure for Perceive and Guide, enabling controlled A/B evaluation of Odyssey search override rules alongside rule-explosion controls and zero-item query expiration alerts.",
-				"Designed the V2 Normalization Service for Item-Pinning, migrating normalization pipelines from Couchbase to MeghaCache and Cassandra to enable multi-step A/B validation before production cutover.",
-				"Deconstructed the Guru monolith to extract CSID, built the Affinity Override Service (prod/non-prod Blob isolation, CCM config), and developed Hulu rule/item performance analytics services.",
-				"Executed zero-downtime Guru migrations from AzureSQL to GCP PostgreSQL, engineered the Manual Shelves Syncer delta-sync microservice, standardized Concord CI/CD pipelines across 6+ search services, and led 48-hour Log4Shell remediation."
+				"Assumed end-to-end ownership of the Cx-Find Facets Tool and led modernization efforts including zero-downtime Elasticsearch-to-OpenSearch migration across US and international markets, reducing cloud infrastructure costs by 20% and lowering operational overhead.",
+				"Redesigned the Facets data model and sync architecture to decouple manual overrides from algorithmic updates across CosmosDB and Cassandra clusters, cutting facet override propagation latency to Walmart.com from 30 minutes to near real-time.",
+				"Optimized Manual Shelves syncer job, and datastore reliability through safe revision-cleanup pipelines reducing the runtime latency by 30%",
+				"Designed and scaled core Search Override platforms (Item-Pinning, Guru, Books, Affinity-Override) and led cache migrations from Couchbase to MeghaCache and Cassandra with multi-step A/B validation prior to production cutover.",
+				"Built an LLM-powered search diagnostic and rank-explainability engine in Sherlock-AI (Python/Agno) that analyzes runtime data across Polaris, Preso, and FNS to surface retrieval drops, explain ranking behavior, and validate manual overrides.",
+				"Architected query-intent override and sequence tagger override backends (Presto, Guru), real-time search signal enrichment services (signal-insight-svc), and end-to-end item indexing diagnostics (item-debugger) to accelerate relevance iteration and search observability.",
+				"Engineered A/B interleaving experiments for Perceive to enable controlled evaluation of Odyssey search override rules, complete with automated guardrails against rule explosion and zero-result queries.",
+				"Executed multiple zero-downtime database migrations (including AzureSQL to GCP PostgreSQL), standardized CI/CD pipelines across all search tool services, and elevated engineering rigor through Holiday readiness programs, operational playbooks, architecture reviews, and mentoring."
 			]
 		},
 		{
@@ -125,17 +123,6 @@
 			]
 		},
 		{
-			"name": "Backend & Distributed Systems",
-			"keywords": [
-				"Java 8 / 11 / 17 / 21",
-				"Spring Boot 2.x / 3.x (MVC, WebFlux, Data JPA)",
-				"Python (Flask)",
-				"REST API & Contract Design",
-				"Concurrency & Microservices",
-				"React.js / Node.js"
-			]
-		},
-		{
 			"name": "Data Pipelines & Datastores",
 			"keywords": [
 				"Apache Spark & Hive",
@@ -158,17 +145,6 @@
 				"Service Mesh / Istio",
 				"CI/CD (Jenkins, GitHub Actions, Maven)"
 			]
-		},
-		{
-			"name": "Observability & Quality",
-			"keywords": [
-				"OpenObserve",
-				"Grafana / Prometheus",
-				"PagerDuty Alerting",
-				"R2C Contract Testing / Looper CI",
-				"JUnit / Mockito / Regression Automation",
-				"SSP, Sonar & Snyk / Apiiro Remediation"
-			]
 		}
 	],
 	"publications": [],
@@ -177,15 +153,15 @@
 		"points": [
 			{
 				"header": "Search Relevance & Override Architecture",
-				"detail": "I architect and scale the backend microservices, query/facet override platforms, and signal pipelines powering Walmart search—bridging product, runtime (Polaris/Preso/FNS), and ranking/algo teams across international markets."
+				"detail": "I architect and scale the backend microservices, query and facet override platforms, and signal pipelines powering Walmart search—bridging product, runtime (Polaris/Preso/FNS), and ranking teams across global markets."
 			},
 			{
 				"header": "Safe Platform Modernization",
-				"detail": "I lead zero-downtime data layer and architecture migrations (Couchbase to Cassandra/MeghaCache, AzureSQL to GCP PostgreSQL, monolith decomposition) using dual-write DAOs, feature flags, and A/B validation."
+				"detail": "I lead zero-downtime datastore, search engine, and architecture migrations (Elasticsearch to OpenSearch, Couchbase to Cassandra/MeghaCache, AzureSQL to GCP PostgreSQL) backed by dual-write safety and A/B validation."
 			},
 			{
 				"header": "Experimentation & AI-Driven Diagnostics",
-				"detail": "From interleaving A/B test infrastructure to LLM-powered search recall debugging (Sherlock-AI), item pipeline tracing (item-debugger), and signal enrichment (signal-insight-svc), I ship observable systems that accelerate relevance iteration."
+				"detail": "From interleaving A/B test infrastructure to LLM-powered rank explainability (Sherlock-AI), item pipeline diagnostics, and signal enrichment, I build observable systems that accelerate search relevance iteration."
 			}
 		]
 	}
